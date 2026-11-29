@@ -27,3 +27,13 @@ static void PrintWelcomeMessage()
 }
 PrintWelcomeMessage();
 #endregion
+
+#region Question 4
+//Write a method PrintBookTitle(string title) that prints "Book title: "
+//+ title. Call it with"Clean Code".
+static void PrintBookTitle(string title)
+{
+    Console.WriteLine("bookttitle" + title);
+}
+PrintBookTitle("Clean Code");
+#endregion
