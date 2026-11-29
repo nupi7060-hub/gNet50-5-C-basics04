@@ -1,4 +1,7 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using System.Diagnostics;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+Console.WriteLine("Hello, World!");
 
 #region Question 1
 //Create a one-dimensional array double[] prices with the values 25.5, 40.0, 33.75. Print
@@ -72,4 +75,17 @@ static void AddBonusPagesByRef(ref int pages)
 {
     pages += 50;
 }
+#endregion
+
+#region Question 8
+//Write a method ReplaceArray(ref double[] prices) that replaces prices entirely with a
+//new array { 10.0, 12.5, 15.0 }.Call it with your prices array and print prices.Length
+//afterward.
+double[] xprices = { 25.5, 40.0 };
+static void ReplaceArray(ref double[] apricess)
+{
+    apricess = new double[] { 10.0, 12.5, 15.0 };
+}
+ReplaceArray(ref xprices);
+Console.WriteLine(xprices.Length);
 #endregion
