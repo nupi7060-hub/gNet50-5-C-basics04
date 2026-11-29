@@ -53,11 +53,23 @@ AddBonusPages(400);
 //with double[] prices = { 25.5, 40.0 }
 //; and print prices[0] afterward. What do you expect to
 //see, and why?
-double[] prices = { 25.5, 40.0 };
+double[]pricess = { 25.5, 40.0 };
 ApplyDiscount(prices);
 Console.WriteLine(prices[0]);
-static void ApplyDiscount(double[] prices)
+static void ApplyDiscount(double[] pricess)
 {
-    prices[0] -= 5;
+    pricess[0] -= 5;
+}
+#endregion
+
+#region Question 7
+//Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+//Call it and print pages afterward. How is the result different from question 5?
+int pages = 400;
+AddBonusPagesByRef(ref pages);
+Console.WriteLine(pages);
+static void AddBonusPagesByRef(ref int pages)
+{
+    pages += 50;
 }
 #endregion
