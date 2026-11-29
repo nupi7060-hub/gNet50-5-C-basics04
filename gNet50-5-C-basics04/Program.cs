@@ -37,3 +37,13 @@ static void PrintBookTitle(string title)
 }
 PrintBookTitle("Clean Code");
 #endregion
+
+#region Question 5
+//Write a method AddBonusPages(int pages) that adds 50 to pages. Call it with a variable
+//int pages = 400; and print pages afterward. What do you expect to see, and why?
+static void AddBonusPages(int pages)
+{
+    Console.WriteLine(pages + 50);
+}
+AddBonusPages(400);
+#endregion
