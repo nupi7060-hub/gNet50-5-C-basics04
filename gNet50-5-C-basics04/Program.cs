@@ -116,5 +116,17 @@ static bool TryGetPrice(string title, out double price)
     price = 0;
     return false;
 }
+#endregion
 
+#region Question 11
+//Write a method PrintAllTitles(params string[] titles) that prints each title on its own line.
+//Call it with three book titles.
+PrintAllTitles("Clean Code", "The Pragmatic Programmer", "pathon");
+static void PrintAllTitles(params string[] titles)
+{
+    foreach (string title in titles)
+    {
+        Console.WriteLine(title);
+    }
+}
 #endregion
